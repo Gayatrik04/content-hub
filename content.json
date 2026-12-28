@@ -1,0 +1,59 @@
+
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "How Frontier AI Is Rewriting Software Security Rules",
+      "author": "McKinsey & Company",
+      "date": "2026-11-03",
+      "topic": "Artificial Intelligence",
+      "status": "published",
+      "image": "assets/images/ai-security.jpg",
+      "imageAlt": "Artificial intelligence and software security",
+      "summary": "How advanced AI is changing the way organizations identify and respond to software security vulnerabilities.",
+      "body": [
+        "Artificial intelligence is changing software security. Advanced AI systems can help identify software vulnerabilities more quickly, creating new challenges for organizations.",
+        "Companies need stronger security processes, faster vulnerability fixes, and better coordination between development and cybersecurity teams."
+      ],
+      "tags": ["AI", "Software Security", "Technology"],
+      "sourceName": "McKinsey & Company",
+      "sourceUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-frontier-ai-is-rewriting-software-security-rules"
+    },
+    {
+      "id": 2,
+      "title": "Securing the Agentic Enterprise: Opportunities for Cybersecurity Providers",
+      "author": "McKinsey & Company",
+      "date": "2026-03-24",
+      "topic": "Cybersecurity",
+      "status": "published",
+      "image": "assets/images/agentic-ai.jpg",
+      "imageAlt": "AI agents and enterprise cybersecurity",
+      "summary": "How the growth of autonomous AI agents is creating new cybersecurity risks for businesses.",
+      "body": [
+        "AI agents are increasingly being used by organizations to perform tasks and support business operations.",
+        "These systems may access company information and digital services, making identity management, access controls, and security monitoring important."
+      ],
+      "tags": ["Cybersecurity", "Agentic AI", "Enterprise"],
+      "sourceName": "McKinsey & Company",
+      "sourceUrl": "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/securing-the-agentic-enterprise-opportunities-for-cybersecurity-providers"
+    },
+    {
+      "id": 3,
+      "title": "McKinsey Technology Trends Outlook 2026",
+      "author": "McKinsey & Company",
+      "date": "2026-09-15",
+      "topic": "Emerging Technology",
+      "status": "draft",
+      "image": "assets/images/technology-trends.jpg",
+      "imageAlt": "Emerging technologies and digital innovation",
+      "summary": "An overview of important technology developments, including AI, robotics, computing, and data infrastructure.",
+      "body": [
+        "Technology continues to transform businesses through developments in artificial intelligence, robotics, computing, and digital infrastructure.",
+        "Organizations are exploring these technologies to improve operations, develop new services, and create business value."
+      ],
+      "tags": ["Technology", "AI", "Innovation"],
+      "sourceName": "McKinsey & Company",
+      "sourceUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech"
+    }
+  ]
+}

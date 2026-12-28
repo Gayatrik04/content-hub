@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub | Technology Insights</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>TechHub</h1>
+        <p>Explore technology, innovation and digital insights.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Explore Technology</h2>
+            <p>Discover articles about AI, cybersecurity, cloud computing and more.</p>
+        </section>
+
+        <section class="filters">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search articles..."
+            >
+
+            <select id="topicFilter">
+                <option value="all">All Topics</option>
+            </select>
+        </section>
+
+        <section class="articles-section">
+            <h2>Latest Articles</h2>
+
+            <div id="articleContainer" class="article-grid">
+                <!-- Articles will load here dynamically -->
+            </div>
+
+            <div id="pagination" class="pagination">
+                <!-- Pagination buttons will appear here -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>TechHub | Technology Insights</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
